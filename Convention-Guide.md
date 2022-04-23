@@ -44,4 +44,11 @@ interface CartCard {
 - 동적인 요소가 필요한 부분에만 CSS in JS 를 사용한다.
 - 그 외의 부분에는 Tailwind를 사용하는걸 원칙으로 한다. 
 
-
+## Commit Message
+- feature: 새로운 기능 추가
+- fix: 버그 수정
+- doc: 문서 수정
+- style: 코드 포맷팅, 세미콜론 누락, 코드 변경 없는 경우
+- refactor: 리팩토링
+- test: 테스트 코드, 리팩토링 테스트 코드 추가
+- chore: 빌드 업무 수정, 패키지 매니저 수정
